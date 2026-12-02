@@ -14,7 +14,7 @@ Acest fișier separă strict trei stări: **identificat în Library**, **copiat 
 | Rol | Fișier identificat | Detalii cunoscute | Stare GitHub |
 |---|---|---|---|
 | Sursă autoritară curentă | `ATLAS3D_CAP01_MODEL_COMPLET_CANDIDAT_V1_2_25_OBIECTE.glb` | 10.774.828 bytes; 25 geometrii; SHA-256 `1421ebb3a45977a8a3310949c630da6569bb53312c403f307f4379ab0de77cb9` | Neîncărcat |
-| Model anatomic original V4.2 | `ATLAS3D_Capitolul_01_V4_2.glb` | 10.127.824 bytes; modelul V4.2 este identificat separat în Library | Neîncărcat |
+| Model anatomic original V4.2 | `ATLAS3D_Capitolul_01_V4_2.glb` | 10.127.824 bytes; SHA-256 `90391ec423544f1b15832fb2e764b776ff2fd8bd2f9c42fefbfcf2667045e307` | Identificat și hash verificat local; neîncărcat |
 | Papilari V1.1 separat | `ATLAS3D_CAP01_MUSCHI_PAPILARI_5_OBIECTE_V1_1.glb` | 5 geometrii; SHA-256 `a4715dd0232d97b82241378a0be9627f0d729a69d37c80d8e14c0ddaca64779a` | Neîncărcat |
 | Model diagnostic V1.1 | `ATLAS3D_CAP01_MODEL_DIAGNOSTIC_25_OBIECTE_PLUS_52_AUXILIARE_V1_1.glb` | 77 geometrii; SHA-256 `70637fa672f43b0abbf7d3d79caa11ed8fb584a05712148c594bbcdae0ce53c6` | Neîncărcat |
 | Trabecule + componente septomarginale V1.2 extrase | `ATLAS3D_CAP01_TRABECULE_VENTRICULARE_SI_SEPTOMARGINALE_V1_2_EXTRASE.glb` | 16 geometrii; SHA-256 `d94ed10d7f77fb21f82c856b45628e469b9033078e21354720d09f9ed1b0c245`; subset extras din candidatul V1.2 | Neîncărcat |

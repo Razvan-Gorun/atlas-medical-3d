@@ -1,0 +1,8 @@
+ATLAS 3D — CAPITOLUL 1 — MANIFEST HASH MODELE
+Verificare: 02.12.2026
+Notă: hash-urile sunt calculate pe copiile materializate din Library; binarele nu sunt încă încărcate în repository.
+
+1421ebb3a45977a8a3310949c630da6569bb53312c403f307f4379ab0de77cb9  ATLAS3D_CAP01_MODEL_COMPLET_CANDIDAT_V1_2_25_OBIECTE.glb
+90391ec423544f1b15832fb2e764b776ff2fd8bd2f9c42fefbfcf2667045e307  ATLAS3D_Capitolul_01_V4_2.glb
+
+Regulă: GLB-ul candidat V1.2 este sursa autoritară curentă și trebuie păstrat byte-for-byte. V4.2 este model istoric de referință, păstrat separat.
